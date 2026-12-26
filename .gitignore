@@ -1,0 +1,46 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor Files and Directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Node Modules (if using npm in future)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build Outputs
+dist/
+build/
+*.min.js.map
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+
+# Sensitive Information
+.env
+.env.local
+*.pem
+*.key
+
+# Backup Files
+*.bak
+*.backup
+
+# OS Generated Files
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Optional: Keep assets folder but ignore PDF if it contains sensitive info
+# assets/resume.pdf

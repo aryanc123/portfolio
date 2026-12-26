@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Personal Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h2>Portfolio</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="resume.html" class="nav-link active">Resume</a></li>
+                <li class="nav-item"><a href="biodata.html" class="nav-link">Bio-data</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Resume Section -->
+    <section class="resume-section">
+        <div class="container">
+            <div class="resume-header">
+                <h1>Professional Resume</h1>
+                <div class="resume-actions">
+                    <button class="btn btn-primary" onclick="window.print()">
+                        <i class="fas fa-print"></i> Print Resume
+                    </button>
+                    <button class="btn btn-secondary" onclick="downloadResume()">
+                        <i class="fas fa-download"></i> Download PDF
+                    </button>
+                </div>
+                <p class="print-note"><i class="fas fa-info-circle"></i> To save as PDF, click Print and select "Save as PDF" as the destination.</p>
+            </div>
+
+            <div class="resume-content" id="resumeContent">
+                <!-- Contact Information Header -->
+                <div class="resume-header-info">
+                    <h1 class="resume-name">Aaryan Chaurasiya</h1>
+                    <div class="resume-contact-details">
+                        <p><i class="fas fa-map-marker-alt"></i> Bengaluru, India | <i class="fas fa-phone"></i> <a href="tel:+918603981331">+91 8603981331</a> | <i class="fas fa-envelope"></i> <a href="mailto:rnchaurasiya43@gmail.com">rnchaurasiya43@gmail.com</a></p>
+                        <p><i class="fab fa-github"></i> <a href="https://github.com/aryanc123" target="_blank">github.com/aryanc123</a> | <i class="fab fa-linkedin"></i> <a href="https://linkedin.com/in/aaryan-chaurasiya-650178332/" target="_blank">linkedin.com/in/aaryan-chaurasiya-650178332/</a></p>
+                    </div>
+                </div>
+
+                <!-- Professional Summary -->
+                <div class="resume-section-block">
+                    <h2 class="section-title">PROFESSIONAL SUMMARY</h2>
+                    <div class="section-content">
+                        <p>
+                            Computer Science Engineering student interested in frontend development, responsive UI design, and modern web technologies. 
+                            Built web applications using React.js, Node.js, Express.js, and MongoDB with hands-on experience in REST API integration, 
+                            authentication systems, and responsive interfaces. Passionate about learning modern frontend workflows and contributing in 
+                            startup environments.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Technical Skills -->
+                <div class="resume-section-block">
+                    <h2 class="section-title">TECHNICAL SKILLS</h2>
+                    <div class="section-content">
+                        <p class="skills-text"><strong>Frontend:</strong> React.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Material UI</p>
+                        <p class="skills-text"><strong>Backend:</strong> Node.js, Express.js, MongoDB, REST APIs</p>
+                        <p class="skills-text"><strong>Tools:</strong> Git, GitHub, VS Code, Postman</p>
+                    </div>
+                </div>
+
+                <!-- Experience -->
+                <div class="resume-section-block">
+                    <h2 class="section-title">EXPERIENCE</h2>
+                    <div class="section-content">
+                        <div class="experience-item">
+                            <div class="experience-header">
+                                <h3>Web Development Intern</h3>
+                                <p class="experience-company">CodSoft | Remote Internship</p>
+                            </div>
+                            <ul class="experience-responsibilities">
+                                <li>Worked on frontend-focused web development tasks and practical project implementations.</li>
+                                <li>Improved understanding of responsive UI design, JavaScript fundamentals, and component structuring.</li>
+                                <li>Gained practical exposure to Git workflows, debugging, and web development practices.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Projects -->
+                <div class="resume-section-block">
+                    <h2 class="section-title">PROJECTS</h2>
+                    <div class="section-content">
+                        <div class="project-item">
+                            <h3>Full-Stack E-commerce Website</h3>
+                            <p class="project-tech"><strong>Technologies:</strong> React.js, Node.js, Express.js, MongoDB</p>
+                            <ul class="project-description">
+                                <li>Developed a responsive e-commerce web application with secure authentication functionality.</li>
+                                <li>Built product listing pages, shopping cart workflow, filtering, and checkout-related interfaces.</li>
+                                <li>Integrated frontend components with backend REST APIs for dynamic product and user data handling.</li>
+                                <li>Focused on responsive layouts, reusable React components, and clean UI structure.</li>
+                                <li><strong>Live Demo:</strong> <a href="https://ecommerce-website-1-s6cn.onrender.com/" target="_blank">ecommerce-website-1-s6cn.onrender.com</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="resume-section-block">
+                    <h2 class="section-title">EDUCATION</h2>
+                    <div class="section-content">
+                        <div class="education-item">
+                            <h3>Bachelor of Engineering (B.E.) — Computer Science Engineering</h3>
+                            <p class="education-details">Brindavan College of Engineering, Bengaluru | Expected Graduation: 2028</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="resume-section-block">
+                    <h2 class="section-title">CERTIFICATIONS</h2>
+                    <div class="section-content">
+                        <ul class="certifications-list">
+                            <li>Web Development Internship Certificate — CodSoft</li>
+                            <li>Artificial Intelligence Fundamentals — IBM SkillsBuild</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="resume.html">Resume</a></li>
+                        <li><a href="biodata.html">Bio-data</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Social Media</h3>
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/aaryan-chaurasiya-650178332/" class="social-link" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/aryanc123" class="social-link" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p><i class="fas fa-envelope"></i> rnchaurasiya43@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> 8603981331</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Dwarakanagar, Bengaluru</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Aaryan Chaurasiya. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
