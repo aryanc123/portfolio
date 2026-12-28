@@ -14,7 +14,7 @@
     --text-dark: #1a202c;
     --text-light: #718096;
     --white: #ffffff;
-    --light-gray: #f7fafc;
+    --light-gray: #fff8e7;
     --border-color: #e2e8f0;
     --success-color: #48bb78;
     --error-color: #f56565;
@@ -31,7 +31,7 @@ body {
     font-family: 'Poppins', sans-serif;
     line-height: 1.6;
     color: var(--text-dark);
-    background-color: var(--white);
+    background-color: var(--light-gray);
 }
 
 .container {
