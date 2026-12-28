@@ -132,10 +132,11 @@ body {
 }
 
 .hero-greeting {
-    font-size: 1.25rem;
+    font-size: 1.75rem;
     margin-bottom: 0.5rem;
-    opacity: 0.9;
-    font-weight: 500;
+    opacity: 0.95;
+    font-weight: 600;
+    letter-spacing: 1px;
 }
 
 .hero-title {
